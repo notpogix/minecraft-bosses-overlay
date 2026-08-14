@@ -1,0 +1,18 @@
+# Local/private files
+.env
+.env.*
+*.log
+
+# OAuth tokens / credentials
+token.txt
+tokens.txt
+oauth.txt
+credentials.txt
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
